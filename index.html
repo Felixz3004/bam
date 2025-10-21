@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Happy Birthday BAM</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="card">
+<canvas id="confetti"></canvas>
+<header>
+<div class="avatar" id="avatar">🎉</div>
+<div class="title">
+<h1 id="greetTitle">Happy Birthday!</h1>
+<p class="lead" id="greetSub">มีความสุขมากนะแบม 18 แล้วทำอะไรคิดเยอะๆ ใช้ชีวิตให้คุ้มอย่าไปเดือดร้อนคนอื่นพอ รักนะจุ๊บๆ</p>
+</div>
+<div class="buttons">
+<button id="playBtn">Play ✨</button>
+<button class="secondary" id="shareBtn">Copy</button>
+</div>
+</header>
+
+
+<div class="message-area">
+<div class="message">
+<label for="nameInput">แบมบี้:</label>
+<input id="nameInput" placeholder="แบมบี้">
+
+
+<label for="msg">ข้อความอวยพร:</label>
+<textarea id="msg">สุขสันต์วันเกิด! 🎂\nขอให้แบมมีความสุขมาก ๆ สมหวังทุกประการ สุขภาพแข็งแรง และมีรอยยิ้มในทุก ๆ วัน ✨</textarea>
+
+
+<div class="controls">
+<button id="updateBtn">อัพเดทตัวอย่าง</button>
+<button class="secondary" id="resetBtn">รีเซ็ต</button>
+</div>
+</div>
+
+
+<div class="preview">
+<div id="previewEmoji">🎂</div>
+<h2 id="previewName">Dear Friend</h2>
+<p id="previewText">ข้อความตัวอย่างจะปรากฏที่นี่เมื่อคุณกดอัพเดท</p>
+</div>
+</div>
+
+
+<div class="footer">
+<p>จากสมาร์ท มีโอ</p>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
